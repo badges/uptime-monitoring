@@ -80,17 +80,17 @@
     "url": "https://img.shields.io/github/issues-search?query=repo%3Abadges%2Fshields",
     "icon": "https://icons.duckduckgo.com/ip3/img.shields.io.ico",
     "slug": "git-hub-issues-badge",
-    "status": "down",
+    "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "99.16%",
+    "uptimeWeek": "99.80%",
+    "uptimeMonth": "99.92%",
     "uptimeYear": "99.94%",
     "time": 1050,
-    "timeDay": 196,
-    "timeWeek": 9929,
-    "timeMonth": 6076,
-    "timeYear": 1256,
+    "timeDay": 283,
+    "timeWeek": 9431,
+    "timeMonth": 5961,
+    "timeYear": 1254,
     "dailyMinutesDown": {
       "2026-02-23": 20,
       "2026-03-03": 22,
@@ -102,7 +102,7 @@
       "2026-11-27": 3,
       "2026-12-07": 1,
       "2026-12-08": 7,
-      "2026-12-11": 0
+      "2026-12-11": 12
     }
   }
 ]
