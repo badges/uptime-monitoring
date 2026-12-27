@@ -48,17 +48,17 @@
     "url": "https://img.shields.io/npm/v/badge-maker",
     "icon": "https://icons.duckduckgo.com/ip3/img.shields.io.ico",
     "slug": "npm-version-badge",
-    "status": "up",
+    "status": "down",
     "uptime": "99.90%",
-    "uptimeDay": "96.40%",
-    "uptimeWeek": "99.49%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "96.06%",
+    "uptimeWeek": "99.44%",
+    "uptimeMonth": "99.83%",
     "uptimeYear": "99.90%",
-    "time": 1484,
-    "timeDay": 23789,
-    "timeWeek": 16349,
-    "timeMonth": 9143,
-    "timeYear": 2040,
+    "time": 1534,
+    "timeDay": 24244,
+    "timeWeek": 17040,
+    "timeMonth": 9540,
+    "timeYear": 2107,
     "dailyMinutesDown": {
       "2026-01-29": 33,
       "2026-04-05": 13,
@@ -72,7 +72,7 @@
       "2026-11-26": 3,
       "2026-11-27": 8,
       "2026-12-08": 16,
-      "2026-12-27": 53
+      "2026-12-27": 58
     }
   },
   {
