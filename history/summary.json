@@ -48,17 +48,17 @@
     "url": "https://img.shields.io/npm/v/badge-maker",
     "icon": "https://icons.duckduckgo.com/ip3/img.shields.io.ico",
     "slug": "npm-version-badge",
-    "status": "down",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "96.43%",
+    "uptimeDay": "96.40%",
     "uptimeWeek": "99.49%",
     "uptimeMonth": "99.84%",
     "uptimeYear": "99.90%",
-    "time": 1483,
-    "timeDay": 25699,
-    "timeWeek": 17210,
-    "timeMonth": 9306,
-    "timeYear": 2043,
+    "time": 1484,
+    "timeDay": 23789,
+    "timeWeek": 16349,
+    "timeMonth": 9143,
+    "timeYear": 2040,
     "dailyMinutesDown": {
       "2026-01-29": 33,
       "2026-04-05": 13,
@@ -72,7 +72,7 @@
       "2026-11-26": 3,
       "2026-11-27": 8,
       "2026-12-08": 16,
-      "2026-12-27": 52
+      "2026-12-27": 53
     }
   },
   {
@@ -80,17 +80,17 @@
     "url": "https://img.shields.io/github/issues-search?query=repo%3Abadges%2Fshields",
     "icon": "https://icons.duckduckgo.com/ip3/img.shields.io.ico",
     "slug": "git-hub-issues-badge",
-    "status": "down",
+    "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "98.22%",
-    "uptimeWeek": "99.75%",
+    "uptimeDay": "98.19%",
+    "uptimeWeek": "99.74%",
     "uptimeMonth": "99.90%",
     "uptimeYear": "99.93%",
-    "time": 1223,
-    "timeDay": 22309,
-    "timeWeek": 12874,
-    "timeMonth": 7472,
-    "timeYear": 1686,
+    "time": 1224,
+    "timeDay": 19944,
+    "timeWeek": 12084,
+    "timeMonth": 7343,
+    "timeYear": 1685,
     "dailyMinutesDown": {
       "2026-02-23": 20,
       "2026-03-03": 22,
@@ -103,7 +103,7 @@
       "2026-12-07": 1,
       "2026-12-08": 7,
       "2026-12-11": 12,
-      "2026-12-27": 25
+      "2026-12-27": 26
     }
   }
 ]
