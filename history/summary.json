@@ -4,17 +4,17 @@
     "url": "https://shields.io/",
     "icon": "https://icons.duckduckgo.com/ip3/shields.io.ico",
     "slug": "shields-io-homepage",
-    "status": "down",
+    "status": "up",
     "uptime": "99.95%",
-    "uptimeDay": "99.33%",
+    "uptimeDay": "99.30%",
     "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.97%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.95%",
-    "time": 671,
-    "timeDay": 19517,
-    "timeWeek": 7893,
-    "timeMonth": 3235,
-    "timeYear": 824,
+    "time": 670,
+    "timeDay": 15624,
+    "timeWeek": 7180,
+    "timeMonth": 3147,
+    "timeYear": 822,
     "dailyMinutesDown": {
       "2026-07-19": 231,
       "2026-09-19": 7,
@@ -49,10 +49,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/img.shields.io.ico",
     "slug": "npm-version-badge",
     "status": "down",
-    "uptime": "99.91%",
-    "uptimeDay": "99.52%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.95%",
+    "uptime": "99.90%",
+    "uptimeDay": "99.22%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "99.94%",
     "uptimeYear": "99.91%",
     "time": 1070,
     "timeDay": 15116,
@@ -72,7 +72,7 @@
       "2026-11-26": 3,
       "2026-11-27": 8,
       "2026-12-08": 16,
-      "2026-12-27": 7
+      "2026-12-27": 11
     }
   },
   {
@@ -80,17 +80,17 @@
     "url": "https://img.shields.io/github/issues-search?query=repo%3Abadges%2Fshields",
     "icon": "https://icons.duckduckgo.com/ip3/img.shields.io.ico",
     "slug": "git-hub-issues-badge",
-    "status": "down",
+    "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.70%",
+    "uptimeWeek": "99.96%",
     "uptimeMonth": "99.95%",
     "uptimeYear": "99.94%",
     "time": 1117,
-    "timeDay": 15204,
-    "timeWeek": 4021,
-    "timeMonth": 5071,
-    "timeYear": 1336,
+    "timeDay": 10144,
+    "timeWeek": 3577,
+    "timeMonth": 4957,
+    "timeYear": 1333,
     "dailyMinutesDown": {
       "2026-02-23": 20,
       "2026-03-03": 22,
@@ -103,7 +103,7 @@
       "2026-12-07": 1,
       "2026-12-08": 7,
       "2026-12-11": 12,
-      "2026-12-27": 0
+      "2026-12-27": 4
     }
   }
 ]
